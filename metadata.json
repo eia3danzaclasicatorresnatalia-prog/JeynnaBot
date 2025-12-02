@@ -1,0 +1,8 @@
+{
+  "name": "JeynaaBot Tu Tutor personal ",
+  "description": "An AI-powered chatbot designed to help students with their homework and doubts across various subjects. It can explain concepts, analyze images and videos, and generate multimedia learning aids.",
+  "requestFramePermissions": [
+    "microphone",
+    "camera"
+  ]
+}
